@@ -7,51 +7,41 @@
   </thead>
   <tr>
     <td>/api/v1/me</td>
-    <td>N/A</td>
+    <td> Reddit4J#getSelfProfile() </td>
   </tr>
   <tr>
     <td>/api/v1/me/blocked</td>
-    <td>N/A</td>
-  </tr>
-  <tr>
-    <td>/api/v1/me/friends</td>
-    <td>N/A</td>
-  </tr>
-  <tr>
-    <td>/api/v1/me/karma</td>
-    <td>N/A</td>
-  </tr>
-  <tr>
-    <td>/api/v1/me/prefs</td>
-    <td>N/A</td>
-  </tr>
-  <tr>
-    <td>/api/v1/me/trophies</td>
-    <td>N/A</td>
+    <td rowspan=2>Reddit4J#getBlocked()</td>
   </tr>
   <tr>
     <td>/prefs/blocked</td>
-    <td>N/A</td>
+  </tr>
+  <tr>
+    <td>/api/v1/me/friends</td>
+    <td rowspan=2>Reddit4J#getFriends()</td>
   </tr>
   <tr>
     <td>/prefs/friends</td>
-    <td>N/A</td>
+  </tr>
+  <tr>
+    <td>/api/v1/me/karma</td>
+    <td>Reddit4J#getKarmaBreakdown()</td>
+  </tr>
+  <tr>
+    <td>/api/v1/me/prefs</td>
+    <td>Reddit4J#getPreferences()</td>
+  </tr>
+  <tr>
+    <td>/api/v1/me/trophies</td>
+    <td>Reddit4J#getTrophies()</td>
   </tr>
   <tr>
     <td>/prefs/messaging</td>
-    <td>N/A</td>
+    <td>Reddit4J#getMessaging()</td>
   </tr>
   <tr>
     <td>/prefs/trusted</td>
-    <td>N/A</td>
-  </tr>
-  <tr>
-    <td>/prefs/where</td>
-    <td>N/A</td>
-  </tr>
-  <tr>
-    <td>/api/needs_captcha</td>
-    <td>N/A</td>
+    <td>Reddit4J#getTrusted()</td>
   </tr>
   <tr>
     <td>/api/v1/collections/add_post_to_collection</td>
@@ -59,19 +49,19 @@
   </tr>
   <tr>
     <td>/api/v1/collections/collection</td>
-    <td>N/A</td>
+    <td>RedditSubreddit#getCollection(UUID)</td>
   </tr>
   <tr>
     <td>/api/v1/collections/create_collection</td>
-    <td>N/A</td>
+    <td>RedditSubreddit#createCollection()#...#execute()</td>
   </tr>
   <tr>
     <td>/api/v1/collections/delete_collection</td>
-    <td>N/A</td>
+    <td>SubredditCollection#delete() </td>
   </tr>
   <tr>
     <td>/api/v1/collections/follow_collection</td>
-    <td>N/A</td>
+    <td>SubredditCollection#follow() <br> SubredditCollection#unfollow() </td>
   </tr>
   <tr>
     <td>/api/v1/collections/remove_post_in_collection</td>
@@ -83,19 +73,17 @@
   </tr>
   <tr>
     <td>/api/v1/collections/subreddit_collections</td>
-    <td>N/A</td>
+    <td>RedditSubreddit#getCollections()</td>
   </tr>
   <tr>
     <td>/api/v1/collections/update_collection_description</td>
-    <td>N/A</td>
+    <td rowspan=3>SubredditCollection#update()</td>
   </tr>
   <tr>
     <td>/api/v1/collections/update_collection_display_layout</td>
-    <td>N/A</td>
   </tr>
   <tr>
     <td>/api/v1/collections/update_collection_title</td>
-    <td>N/A</td>
   </tr>
   <tr>
     <td>/api/v1/subreddit/emoji.json</td>
@@ -111,11 +99,11 @@
   </tr>
   <tr>
     <td>/api/v1/subreddit/emoji_custom_size</td>
-    <td>N/A</td>
+    <td>RedditSubreddit#setEmojisCustomSize(Dimension) <br> Note: this endpoint is for setting the custom size.<br> Check out RedditSubreddit#getEmojisCustomSize()</td>
   </tr>
   <tr>
     <td>/api/v1/subreddit/emojis/all</td>
-    <td>N/A</td>
+    <td>RedditSubreddit#getSubredditEmojis()</td>
   </tr>
   <tr>
     <td>/api/clearflairtemplates</td>
