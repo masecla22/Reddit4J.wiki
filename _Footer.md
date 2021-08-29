@@ -1,1 +1,1 @@
-Something wrong? [Open an issue.](https://github.com/masecla22/Reddit4J/issues). Something missing? (Open a pull request.)[https://github.com/masecla22/Reddit4J/pulls]
+Something wrong? [Open an issue.](https://github.com/masecla22/Reddit4J/issues). Something missing? [Open a pull request.](https://github.com/masecla22/Reddit4J/pulls)
