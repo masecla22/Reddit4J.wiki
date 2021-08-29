@@ -91,7 +91,7 @@
   </tr>
   <tr>
     <td>/api/v1/subreddit/emoji/emoji_name</td>
-    <td>N/A</td>
+    <td>SubredditEmoji#delete()</td>
   </tr>
   <tr>
     <td>/api/v1/subreddit/emoji_asset_upload_s3.json</td>
